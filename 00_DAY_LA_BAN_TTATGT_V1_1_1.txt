@@ -1,0 +1,3 @@
+ĐÂY LÀ BẢN TTATGT V1.1.1 KHÔNG CÓ CHECKLIST THỰC ĐỊA.
+Giữ nguyên ngân hàng NĐ168, NĐ238, NĐ336 và các trường hậu quả pháp lý.
+Kiểm tra sau triển khai: /version.json phải ghi TTATGT V1.1.1.

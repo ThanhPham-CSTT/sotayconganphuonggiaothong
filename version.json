@@ -1,0 +1,15 @@
+{
+  "release": "TTATGT V1.1.1",
+  "edition": "Full Legal Consequences – No Field Checklist Edition",
+  "data_locked_at": "2026-08-31",
+  "nd238_effective_from": "2026-08-15",
+  "nd168_nd238_rows": 455,
+  "total_rows": 620,
+  "offline_cache": "so-tay-ttatgt-v111-no-checklist-20260831",
+  "status": "current",
+  "rows_with_deduct_points": 126,
+  "rows_with_supplementary_sanctions": 42,
+  "rows_with_confiscation": 26,
+  "rows_with_temporary_seizure_guidance": 455,
+  "field_checklist": false
+}

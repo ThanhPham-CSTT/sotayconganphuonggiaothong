@@ -1,0 +1,11 @@
+BÁO CÁO KIỂM TOÁN TTATGT V1.1
+
+- NĐ168/NĐ238: 455 dòng.
+- Có trừ điểm GPLX: 126 dòng.
+- Có hình thức xử phạt bổ sung: 42 dòng.
+- Có tịch thu tang vật/phương tiện: 26 dòng.
+- Có hướng dẫn tạm giữ: 455/455 dòng.
+- Tra cứu trực tiếp theo cú pháp: Điều 6 khoản 9 điểm b.
+
+Lưu ý: tạm giữ là biện pháp ngăn chặn/bảo đảm xử lý, không phải hình thức xử phạt bổ sung.
+Việc áp dụng phải căn cứ Luật Xử lý vi phạm hành chính và quy định quản lý, bảo quản hiện hành.

@@ -1,0 +1,18 @@
+SỔ TAY TTATGT – TRẬT TỰ ĐÔ THỊ V1.0
+
+Phạm vi dữ liệu:
+- NĐ168/2024/NĐ-CP và NĐ238/2026/NĐ-CP: 455 dòng.
+- NĐ238 đang áp dụng từ 15/08/2026: 12 dòng sửa đổi, bổ sung trong ngân hàng.
+- NĐ336: 165 dòng dữ liệu pháp lý/tình huống đô thị.
+- Tổng dữ liệu độc lập: 620 dòng.
+
+Đã loại bỏ:
+- Toàn bộ dữ liệu, checklist, giao diện và tệp PCCC.
+- Tham chiếu NĐ106/2025/NĐ-CP và NĐ69/2026/NĐ-CP.
+
+Giữ nguyên:
+- Giao diện và bố cục V14.4.
+- Tìm kiếm tiếng Việt đậu/đỗ/dừng.
+- Bộ lọc theo loại phương tiện.
+- Tự cuộn đến kết quả sau khi bấm Tra cứu hoặc Enter.
+- Chế độ ngoại tuyến và cấu trúc triển khai Vercel.

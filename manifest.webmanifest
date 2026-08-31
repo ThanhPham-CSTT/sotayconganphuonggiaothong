@@ -1,0 +1,21 @@
+{
+  "name": "Sổ tay TTATGT – Trật tự đô thị V1.1.1",
+  "short_name": "TTATGT V1.1.1",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#081426",
+  "theme_color": "#0b5ea8",
+  "description": "Tra cứu NĐ168, NĐ238 và NĐ336 theo loại phương tiện, hành vi, mức phạt và thẩm quyền.",
+  "icons": [
+    {
+      "src": "assets/image_01_fb2164d4c4.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/image_02_cb1879fb48.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
