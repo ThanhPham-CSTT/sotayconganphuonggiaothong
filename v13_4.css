@@ -13,3 +13,11 @@
 .gplx-revoke{background:#fff4df;border-color:#d0972b;color:#794d04}
 .gplx-neutral{background:#e9f4ed;border-color:#87b29a;color:#214d33}
 .gplx-unknown{background:#f3f4f6;border-color:#9ca3af;color:#3d4652}
+
+/* V2.1 sanction filters */
+.sanction-chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px;margin:8px 0}
+.sanction-chips button{min-height:68px;border:1px solid #dae2ee;border-radius:12px;padding:8px;background:#f5f8ff;color:#173a70;text-align:left;display:flex;flex-direction:column;gap:3px;cursor:pointer}
+.sanction-chips button b{font-size:23px;color:#1d4ed8}.sanction-chips button span{font-size:12px;line-height:1.3;font-weight:750}
+.sanction-chips button[data-sanction=tangvat],.sanction-chips button[data-sanction=phuongtien]{background:#fff3ef;color:#9a3412;border-color:#fed7aa}
+.sanction-chips button[data-sanction=tangvat] b,.sanction-chips button[data-sanction=phuongtien] b{color:#c2410c}
+.sanction-detail{white-space:pre-wrap;overflow-wrap:anywhere}.sanction-alert,.hold-alert{display:block;margin-bottom:5px;color:#9a201b;font-size:13px}.hold-alert{color:#795405}.condition-note{white-space:pre-wrap;background:#fff8e6;border-left:3px solid #d99b29;padding:7px;margin:5px 0;color:#694a12;font-size:12px}

@@ -1,0 +1,51 @@
+BÁO CÁO RÀ SOÁT CHUYÊN SÂU HÌNH THỨC XỬ LÝ – V2.1
+Mốc rà soát 28/12/2026
+
+A. Phạm vi
+Tiếp nối bản V2.0, giữ 835 dòng điều/khoản/điểm. Rà soát liên kết tịch thu,
+tước GPLX, tước giấy phép/phù hiệu khác, đình chỉ, khắc phục, tạm giữ
+theo văn bản điện tử NĐ168/2024, NĐ238/2026 và NĐ336/2025.
+
+B. Kết quả toàn bộ ngân hàng (bao gồm dòng có hiệu lực tương lai)
+36 dòng có căn cứ tịch thu (12 tang vật; 26 phương tiện; 2 dòng thuộc cả hai).
+41 dòng ở V2.0 bao gồm 5 dòng chỉ nhắc ngoại lệ tịch thu trong biện pháp
+khắc phục hậu quả. Đã loại 5 dòng đếm nhầm; làm sạch cả chỗ nhắc lại
+tịch thu trong quy định tước GPLX, không loại căn cứ tịch thu chính xác.
+95 dòng khớp danh mục cụ thể tại điểm a–n khoản 1 Điều 48 NĐ168.
+Đã loại điểm g khoản 5 Điều 6 theo khoản 14 Điều 19 NĐ238.
+Ghi rõ điều kiện người dưới 16 tuổi/ người điều khiển phương tiện theo
+điểm d, đ khoản 1 Điều 48. Các dòng khác không mặc định được tạm giữ:
+đối chiếu điểm o khoản 1, khoản 2, khoản 3 Điều 48, Điều 125 Luật XLVPHC.
+NĐ336: Điều 24 là xử lý tình huống không xuất trình giấy tờ, không phải
+danh mục cố định những hành vi bị tạm giữ.
+22 dòng có tước GPLX; 51 dòng tước giấy phép/phù hiệu/chứng chỉ khác;
+7 dòng có đình chỉ; 146 dòng có liên kết khắc phục hậu quả.
+Đã sửa 8 nhãn tước GPLX nhầm ở Điều 40 do tiêu đề chương lẫn trong nội dung;
+bổ sung câu thứ hai điểm đ khoản 18 Điều 32, sửa OCR "b uộc".
+208 dòng trừ điểm GPLX được giữ nguyên.
+181 dòng thuộc danh mục thẩm quyền CAP có điều kiện: không phải kết luận
+tự động được xử phạt. Tịch thu đối chiếu riêng điểm d khoản 4 Điều 43
+NĐ168 được sửa tại Điều 14 NĐ238, Điều 41 và Điều 45 NĐ168, Luật XLVPHC.
+Dữ liệu ngữ cảnh: điều kiện chứng minh nguồn gốc phương tiện, tái phạm,
+thẩm quyền, tạm giữ giấy tờ, nguồn văn bản và khoản liên quan.
+Nhóm thống kê có thể giao nhau; không cộng các nhóm để tính tổng hành vi.
+
+C. Kiểm tra
+27 kiểm tra hồi quy V2.0 và 37 kiểm tra thêm về hình thức xử lý, lọc,
+nguyên bản điều khoản và chức năng hiển thị bằng Node VM: đạt.
+10/10 nhóm từ khóa và 8/8 nhóm hình thức trong tự kiểm tra ứng dụng: đạt.
+Kiểm tra cú pháp JavaScript, danh mục tài nguyên và gói ZIP.
+Môi trường hiện tại thiếu trình duyệt Chromium thực thi; chưa kiểm thử
+giao diện thực tế trên Chrome/iOS/iPadOS. Chưa triển khai Vercel.
+Kiểm tra tự động dựa trên văn bản điện tử và một số đối chiếu nguồn
+Chính phủ; chưa đối chiếu thủ công từng trang văn bản ký số hoặc toàn bộ
+pháp luật liên quan. Không phải bản hợp nhất chính thức.
+Biểu ghi không tìm thấy căn cứ không đồng nghĩa chắc chắn không áp dụng.
+Nội dung cần được kiểm duyệt nghiệp vụ trước khi xử phạt.
+
+D. Nguồn
+NĐ168: https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm
+NĐ238: https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-238-2026-nd-cp-sua-doi-quy-dinh-xu-phat-vi-pham-giao-thong-duong-bo-tru-diem-phuc-hoi-diem-giay-phep-lai-xe-119260630142033452.htm
+Bản ký: https://vanban.chinhphu.vn/?docid=218613&pageid=27160
+NĐ336: https://vanban.chinhphu.vn/?docid=216275&pageid=27160
+Bản chép: https://vanban.org/van-ban/nghi-dinh-336-2025-nd-cp-xu-phat-vi-pham-hanh-chinh-hoat-dong-duong-bo

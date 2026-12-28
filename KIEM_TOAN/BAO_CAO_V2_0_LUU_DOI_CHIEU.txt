@@ -1,0 +1,37 @@
+BÁO CÁO RÀ SOÁT DỮ LIỆU VÀ KIỂM THỬ SỔ TAY TTATGT V2.0
+Ngày 28/12/2026
+
+1. Phạm vi:
+- Nghị định 168/2024/NĐ-CP: Điều 6–40.
+- Nghị định 238/2026/NĐ-CP: sửa đổi, bổ sung NĐ168; cập nhật các điểm/khoản hành vi và các điều khoản hậu quả liên quan; khoản 4 Điều 41, khoản 4 Điều 43 và lộ trình riêng tại Điều 18.
+- Nghị định 336/2025/NĐ-CP: Điều 5–15.
+- Không phải rà soát toàn bộ hệ thống văn bản pháp luật về giao thông ngoài ba nghị định này; không phải bản hợp nhất pháp luật chính thức.
+
+2. Kết quả:
+Bản cũ 625 dòng; bản tái lập 835 dòng có mã điều/khoản/điểm duy nhất.
+663 dòng NĐ168/NĐ238 (bao gồm 1 dòng dẫn chiếu Điều 39 khoản 8).
+172 dòng NĐ336.
+208 dòng có căn cứ trừ điểm GPLX.
+30 dòng liên kết tước GPLX, không tìm thấy trừ điểm tương ứng.
+181 dòng có trong danh mục thẩm quyền CAP theo đối chiếu tự động; còn phải kiểm tra giới hạn, chức năng nhiệm vụ, chủ thể, hình thức xử phạt.
+Các mức phạt được giữ theo nội dung khoản và điểm, không tự nhân đôi tiền phạt.
+Tách trừ điểm, tước giấy phép, tịch thu, hậu quả khác, khắc phục, tạm giữ có điều kiện.
+Các hành vi liên quan thiết bị có mốc áp dụng riêng 2028/2029 được ghi chú, không tự động áp dụng trước hạn.
+Điều 32 khoản 17 điểm d, đ, e, g đã loại theo NĐ238.
+Các sửa đổi cụm từ thuộc phạm vi ngân hàng hành vi: chương trình kiểm tra không còn lỗi không khớp chuỗi.
+Các liên kết hậu quả được phân tích theo tham chiếu trong điều; kèm nội dung đầy đủ các khoản liên quan. Không đồng nghĩa đã kiểm duyệt pháp lý thủ công 100%.
+
+3. Kiểm thử:
+- 27 kiểm tra trực tiếp trong Node VM, kiểm tra số dòng và không trùng mã điều khoản điểm.
+- 10/10 kiểm tra từ khóa ngắn đúng nhóm nghĩa.
+- Kiểm tra cú pháp JS và danh mục cache.
+- Thử Playwright trên môi trường hiện tại không chạy do thiếu tệp thực thi Chromium; chưa xác minh giao diện bằng trình duyệt thật hoặc iOS/iPadOS.
+- Vercel Production chưa được thay đổi.
+
+4. Nguồn:
+NĐ168: https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm
+NĐ238: https://vanban.chinhphu.vn/?docid=218613&pageid=27160&typegroupid=4
+Bản điện tử lấy nội dung: https://vanban.org/van-ban/nghi-dinh-238-2026-nd-cp-sua-doi-168-2024-nd-cp-quy-dinh-xu-phat
+NĐ336: https://vanban.chinhphu.vn/?docid=216275&pageid=27160&typegroupid=4
+Bản điện tử lấy nội dung: https://vanban.org/van-ban/nghi-dinh-336-2025-nd-cp-xu-phat-vi-pham-hanh-chinh-hoat-dong-duong-bo
+Bản ký số Chính phủ đã xác minh thông tin nhận diện, ngày hiệu lực; chưa đối chiếu từng trang bản ký số với bản chép điện tử. Có thể tồn tại lỗi OCR, lỗi ghép dẫn chiếu hoặc điều kiện đặc biệt.

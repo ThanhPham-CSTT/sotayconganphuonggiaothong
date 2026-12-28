@@ -1,0 +1,22 @@
+SỔ TAY TTATGT V2.1 – RÀ SOÁT HÌNH THỨC XỬ PHẠT
+Ngày rà soát: 28/12/2026.
+
+1. Giải nén ZIP. Mở thư mục chứa index.html.
+2. Truy cập kho GitHub cũ: https://github.com/ThanhPham-CSTT/sotayconganphuonggiaothong
+3. Add file > Upload files. Chọn index.html, search_ttatgt_v210.js, sw.js,
+   v13_4.css, version.json, manifest.webmanifest, vercel.json và thư mục assets.
+   Không tải nguyên ZIP, không tạo thư mục bao ngoài. Các tài liệu TXT và
+   thư mục KIEM_TOAN chỉ để lưu đối chiếu, không cần tải lên GitHub.
+4. Commit trực tiếp vào main với nội dung Cap nhat TTATGT V2.1.
+5. Mở dự án cũ trên Vercel > Deployments. Chờ trạng thái Ready.
+6. Kiểm tra https://sotayconganphuonggiaothong-ecru.vercel.app
+   Tiêu đề V2.1; mở /version.json nếu cần kiểm tra phiên bản.
+7. Ctrl+F5 trên máy tính. Đối với iPad/iPhone, mở có mạng và đóng/mở lại.
+8. Bấm Chạy kiểm tra hồi quy V2.1: 10/10 nhóm từ khóa và 8/8 nhóm xử lý.
+   Thử riêng "tịch thu tang vật", "tịch thu phương tiện", "tạm giữ".
+   Tìm "nồng độ cồn", kiểm tra mức 04/10 điểm và hành vi tước GPLX.
+9. Nếu lỗi, có thể dùng Instant Rollback trên Vercel. Không cần tạo dự án mới.
+
+Dữ liệu offline được cập nhật qua cache V2.1. Không tự động sử dụng
+kết quả như quyết định xử phạt. Đối chiếu văn bản gốc, điều kiện, chủ thể,
+thẩm quyền, thời điểm hành vi và Luật XLVPHC.

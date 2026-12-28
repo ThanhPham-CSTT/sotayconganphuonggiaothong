@@ -1,11 +1,17 @@
 {
-  "release": "TTATGT V2.0",
+  "release": "TTATGT V2.1",
   "audit_date": "2026-12-28",
   "rows": 835,
-  "nd168_nd238": 663,
-  "nd336": 172,
+  "confiscation": 36,
+  "tangvat": 12,
+  "phuongtien": 26,
+  "hold_listed": 95,
+  "revoke_gplx": 22,
+  "revoke_other": 51,
+  "suspend": 7,
+  "remedy": 146,
   "points": 208,
   "cap_listed": 181,
-  "status": "source transcription audit; not official consolidated text",
-  "offline_cache": "so-tay-ttatgt-v200-20261228"
+  "offline_cache": "so-tay-ttatgt-v210-20261228",
+  "status": "source transcription, sanction linkage audit; not official consolidated text"
 }
