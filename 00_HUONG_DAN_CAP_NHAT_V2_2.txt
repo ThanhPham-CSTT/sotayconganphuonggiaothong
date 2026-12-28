@@ -1,0 +1,22 @@
+SỔ TAY TTATGT V2.2 – TỔNG KIỂM TOÁN PHÁP LÝ VÀ THẨM QUYỀN
+Ngày rà soát: 28/12/2026.
+
+1. Giải nén ZIP. Mở thư mục chứa index.html.
+2. Truy cập kho GitHub cũ: https://github.com/ThanhPham-CSTT/sotayconganphuonggiaothong
+3. Add file > Upload files. Chọn index.html, search_ttatgt_v220.js, sw.js,
+   v13_4.css, version.json, manifest.webmanifest, vercel.json và thư mục assets.
+   Không tải file ZIP, không tạo thư mục bao ngoài. Các tài liệu TXT và
+   thư mục KIEM_TOAN chỉ để lưu đối chiếu, không cần tải lên GitHub.
+4. Commit trực tiếp vào main: Cap nhat TTATGT V2.2.
+5. Vercel > Deployments, chờ Ready. Không tạo dự án mới.
+6. Mở https://sotayconganphuonggiaothong-ecru.vercel.app
+   Kiểm tra tiêu đề V2.2 và /version.json.
+7. Ctrl+F5 trên máy tính; iPad/iPhone mở có mạng, đóng và mở lại ứng dụng.
+8. Bấm Chạy kiểm tra hồi quy V2.2: 10/10 từ khóa, 8/8 nhóm xử lý, 7/7 ma trận.
+9. Thử nồng độ cồn, mũ bảo hiểm, tịch thu tang vật, Trưởng Công an phường,
+   các nút lọc thẩm quyền. Mở chi tiết ma trận để kiểm tra căn cứ, lập BB,
+   điều kiện QĐ, tạm giữ, tịch thu, trừ điểm và hướng xử lý.
+10. Nếu lỗi, Instant Rollback trên Vercel về bản trước.
+
+Lưu ý: danh mục phân định không phải là kết luận đủ thẩm quyền ra QĐ.
+Không sử dụng riêng phần mềm làm căn cứ quyết định xử phạt.

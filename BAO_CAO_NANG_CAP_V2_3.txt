@@ -1,0 +1,25 @@
+BÁO CÁO NÂNG CẤP V2.3 – 28/12/2026
+- Giữ nguyên chính xác 835 bản ghi V2.2; không tuyên bố tổng kiểm toán
+  pháp lý lần mới. Các giới hạn kiểm toán cũ vẫn còn, xem KIEM_TOAN.
+- Thêm bảng xử lý tình huống: chọn, bỏ, chống thêm trùng và xóa vụ việc;
+  chọn một chủ thể và xác nhận điều kiện; hiển thị nguyên khoản từng dòng.
+- Tách khung theo chủ thể từ dữ liệu kiểm tra V2.2. Chỉ cộng khi đủ thông tin
+  trên giả định các hành vi độc lập; không nhân đôi tự động. Các khung
+  biến đổi, tham chiếu, chưa xác minh, chưa có hiệu lực không được cộng.
+- Chặn tổng hợp khi chọn nhiều dòng nồng độ cồn/từ chối kiểm tra, để
+  xác minh có phải các khung thay thế hay các hành vi độc lập.
+  Không tự phát hiện được mọi trường hợp hành vi liên quan/trùng lặp.
+- GPLX: lấy mức cao nhất trong một lần xử phạt, không cộng; kiểm tra
+  cùng GPLX, số điểm còn lại và trường hợp đang bị tước. Khi có tước
+  trong danh sách hoặc còn điều kiện chưa đủ, không tự chốt số điểm.
+- Thẩm quyền: sàng lọc danh mục và giới hạn khung từng hành vi; không
+  dùng tổng tiền để xác định thẩm quyền. Không tự gán chức danh nhận hồ sơ.
+- Hiển thị tịch thu, tước, đình chỉ, tạm giữ, khắc phục; giữ căn cứ và
+  điều kiện từng dòng. Không tự cộng thời hạn tước, ra QĐ tạm giữ/tịch thu.
+- Sao chép phiếu tổng hợp tham khảo và nội dung từng hành vi, không phải
+  mẫu biên bản/QĐ chính thức. Không lưu thông tin cá nhân hay đồng bộ.
+- Căn cứ: Điều 52 Luật XLVPHC; Điều 50 NĐ168, Điều 17 NĐ238.
+  Liên kết nguồn Chính phủ nằm trong app; NĐ336 theo V2.2.
+- Kiểm thử Node: bộ hồi quy cũ (27 + 37 + 35 phép), tự kiểm tra 10/10,
+  8/8, 7/7; 45 kiểm tra logic mới, 13 thao tác DOM giả lập.
+  Chưa kiểm thử trên Safari/iPad, chưa triển khai Vercel.

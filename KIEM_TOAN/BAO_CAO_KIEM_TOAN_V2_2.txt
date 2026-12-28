@@ -1,0 +1,39 @@
+BÁO CÁO PHẠM VI KIỂM TOÁN V2.2 – 28/12/2026
+I. Dữ liệu
+- 835 dòng: 663 NĐ168 đã cập nhật NĐ238 và 172 NĐ336.
+- Ma trận riêng từng hành vi: 181 trong danh mục Trưởng CAP; 178 qua sàng
+  lọc cơ bản khung tiền, 3 cần xác minh (điểm a, c, d khoản 8 Điều 32);
+  654 ngoài danh mục; 204 thuộc nhóm lực lượng tại khoản 3 Điều 41 NĐ168;
+  688 trong danh mục phân định CSGT. Các nhóm có thể giao nhau.
+- Ma trận độc lập khớp 181 dòng phân định cũ, không có sai khác danh mục.
+- 834 dòng khớp nội dung khoản và hành vi với bộ văn bản điện tử hợp nhất
+  nội bộ; 1 dòng dẫn chiếu cần tra cứu tiếp (khoản 8 Điều 39 NĐ168).
+  Đây KHÔNG phải xác minh độc lập từng dòng trên bản ký số.
+- 16 dòng có khung tiền biến đổi hoặc chưa phân tích được tự động.
+- Giữ các nhóm xử lý: 208 trừ điểm; 22 tước GPLX; 36 tịch thu (12 nhóm
+  tang vật, 26 phương tiện; có giao nhau); 95 thuộc danh mục tạm giữ;
+  146 có biện pháp khắc phục. Đếm dòng dữ liệu, không phải số vụ.
+II. Căn cứ trọng tâm
+- NĐ168: Điều 41, 43, 45, 46, 48, 50; NĐ238 sửa đổi liên quan.
+- NĐ336: Điều 16, 18, 20, 21; thẩm quyền lập biên bản riêng.
+- Luật XLVPHC: Điều 52, 125; NĐ189/2025 về thẩm quyền.
+- Liên kết Cổng TTĐT Chính phủ tại kết quả và mục nguồn.
+- Theo dõi Luật 40/2026/QH16 (hiệu lực chung 01/01/2028, lưu ý ngoại lệ)
+  và NĐ452/2026 (hiệu lực chung 15/02/2027, lưu ý điều khoản hiệu lực
+  riêng; không tự coi là văn bản sửa trực tiếp NĐ168/336).
+III. Kiểm thử
+- Kiểm tra mã JavaScript; số dòng, khóa duy nhất; 27 kiểm tra hồi quy
+  trực tiếp, 37 kiểm tra xử lý và bộ lọc, 35 kiểm tra ma trận;
+  tự kiểm tra 10/10 từ khóa, 8/8 nhóm xử lý, 7/7 ma trận.
+- Kiểm thử bằng Node/DOM giả lập; chưa kiểm thử thực tế Safari iPad hay
+  bản triển khai Vercel của người dùng.
+IV. Giới hạn
+- Chưa xác minh mọi điều khoản trên bản ký số hoặc đủ toàn bộ văn bản
+  hướng dẫn, quy định địa phương và phân công công tác của đơn vị.
+- Không thay thế đối chiếu hồ sơ, chứng cứ, chủ thể, hiệu lực theo thời
+  điểm, chức danh, nhiệm vụ được giao, mọi hình thức bổ sung, trị giá
+  tang vật, biện pháp khắc phục và các tình tiết thực tế.
+- Không cho phép diễn giải màu xanh là quyết định được xử phạt.
+- Hồ sơ có nhiều hành vi: xét từng hành vi và toàn bộ thẩm quyền;
+  chuyển cấp đúng thẩm quyền nếu vượt, không chia tách để giữ thẩm quyền.
+- Xem KIEM_TOAN/MA_TRAN_V2_2.json và kết quả kiểm thử kèm theo.

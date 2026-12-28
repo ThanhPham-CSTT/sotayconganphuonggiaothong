@@ -1,0 +1,27 @@
+SỔ TAY TTATGT V2.3 – HỖ TRỢ XỬ LÝ VỤ VIỆC NHIỀU HÀNH VI
+Ngày dữ liệu: 28/12/2026. Giữ nguyên 835 dòng pháp lý V2.2.
+
+1. Giải nén ZIP. Mở thư mục chứa index.html.
+2. Truy cập GitHub: https://github.com/ThanhPham-CSTT/sotayconganphuonggiaothong
+3. Add file > Upload files. Chọn index.html, search_ttatgt_v230.js,
+   case_ttatgt_v230.js, sw.js, v13_4.css, version.json, manifest.webmanifest,
+   vercel.json và thư mục assets. PHẢI tải cả hai file JS V2.3.
+   Không tải nguyên file ZIP, không tạo thư mục bao ngoài.
+   Các tài liệu TXT và thư mục KIEM_TOAN chỉ lưu đối chiếu.
+4. Commit changes vào main: Cap nhat TTATGT V2.3.
+5. Vercel > Deployments > chờ Ready; không tạo dự án mới.
+6. Mở https://sotayconganphuonggiaothong-ecru.vercel.app
+   Kiểm tra tiêu đề V2.3, /version.json. Ctrl+F5 trên máy tính.
+   Trên iPad, mở có mạng, đóng rồi mở lại ứng dụng để cập nhật cache.
+7. Chạy kiểm tra hồi quy V2.3: 10/10 từ khóa, 8/8 nhóm xử lý, 7/7 ma trận.
+8. Kiểm tra vụ việc: tìm hành vi, bấm + Thêm vào vụ việc, tìm tiếp hành vi khác.
+   Chọn cá nhân/tổ chức, kiểm tra cùng chủ thể và đúng điều kiện, đánh dấu xác nhận.
+   Chọn trạng thái GPLX, điền điểm còn lại nếu đã tra cứu chính thức.
+   Đọc cảnh báo và nguyên khoản; bấm sao chép nội dung tham khảo nếu cần.
+9. Bỏ từng hành vi hoặc xóa vụ việc. Vụ việc chỉ lưu tạm trên trang; tải lại sẽ mất.
+   Không phải công cụ lưu hồ sơ, không nhập thông tin cá nhân.
+10. Nếu lỗi, dùng Instant Rollback trên dự án hiện có.
+
+LƯU Ý: Tổng khung chỉ là phép cộng tham khảo khi từng hành vi độc lập,
+đúng chủ thể, đúng thời điểm và điều kiện. Khung biến đổi hoặc chưa xác
+minh sẽ không tự tính. Không phải mức phạt cụ thể hay quyết định xử phạt.

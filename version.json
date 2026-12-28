@@ -1,5 +1,5 @@
 {
-  "release": "TTATGT V2.1",
+  "release": "TTATGT V2.2",
   "audit_date": "2026-12-28",
   "rows": 835,
   "confiscation": 36,
@@ -12,6 +12,15 @@
   "remedy": 146,
   "points": 208,
   "cap_listed": 181,
-  "offline_cache": "so-tay-ttatgt-v210-20261228",
-  "status": "source transcription, sanction linkage audit; not official consolidated text"
+  "offline_cache": "so-tay-ttatgt-v220-20261228",
+  "status": "legal structure and jurisdiction audit, no automatic adjudication",
+  "cap_conditional": 178,
+  "cap_verify": 3,
+  "cap_outside": 654,
+  "cstt_listed": 204,
+  "csgt_listed": 688,
+  "source_match": 834,
+  "source_review": 1,
+  "amount_review": 16,
+  "matrix_corrections": 0
 }
