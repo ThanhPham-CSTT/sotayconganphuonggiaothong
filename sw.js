@@ -1,7 +1,7 @@
 'use strict';
-var CACHE='so-tay-ttatgt-v112-gplx-20261228';
+var CACHE='so-tay-ttatgt-v200-20261228';
 var CORE=[
-  './','./index.html','./manifest.webmanifest','./version.json','./v13_4.css?v=112','./v13_4.js','./search_ttatgt_v112.js',
+  './','./index.html','./manifest.webmanifest','./version.json','./v13_4.css?v=200','./search_ttatgt_v200.js',
   './assets/image_01_fb2164d4c4.png','./assets/image_02_cb1879fb48.png',
   './assets/image_03_f45d1b284f.svg','./assets/image_04_c014c16aa5.svg',
   './assets/image_06_2a1cb1950c.svg',

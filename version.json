@@ -1,17 +1,11 @@
 {
-  "release": "TTATGT V1.1.2",
-  "edition": "GPLX Points and Evidence Patch",
-  "data_locked_at": "2026-08-31",
-  "nd238_effective_from": "2026-08-15",
-  "nd168_nd238_rows": 460,
-  "total_rows": 625,
-  "offline_cache": "so-tay-ttatgt-v112-gplx-20261228",
-  "status": "current",
-  "rows_with_deduct_points": 135,
-  "rows_with_supplementary_sanctions": 42,
-  "rows_with_confiscation": 26,
-  "rows_with_temporary_seizure_guidance": 455,
-  "field_checklist": false,
-  "points_review_date": "2026-12-28",
-  "points_review_scope": "Existing bank and five added rows; grouped/unverified rows require original-law comparison. Other legal fields not fully audited."
+  "release": "TTATGT V2.0",
+  "audit_date": "2026-12-28",
+  "rows": 835,
+  "nd168_nd238": 663,
+  "nd336": 172,
+  "points": 208,
+  "cap_listed": 181,
+  "status": "source transcription audit; not official consolidated text",
+  "offline_cache": "so-tay-ttatgt-v200-20261228"
 }

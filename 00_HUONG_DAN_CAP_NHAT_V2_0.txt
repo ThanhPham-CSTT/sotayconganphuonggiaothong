@@ -1,0 +1,23 @@
+SỔ TAY TTATGT – TRẬT TỰ ĐÔ THỊ V2.0
+Mốc rà soát: 28/12/2026.
+
+CẬP NHẬT QUA GITHUB (giữ nguyên đường dẫn Vercel):
+1. Giải nén ZIP. Mở thư mục vừa giải nén; thấy index.html, sw.js,
+   search_ttatgt_v200.js, v13_4.css, version.json, manifest.webmanifest, vercel.json, assets.
+2. Đăng nhập GitHub đúng tài khoản ThanhPham-CSTT, mở dự án
+   https://github.com/ThanhPham-CSTT/sotayconganphuonggiaothong
+3. Nhấn Add file > Upload files. Kéo các tệp và thư mục assets từ bước 1 vào ô tải.
+   Không tải nguyên file ZIP. Không tạo thư mục bao ngoài chứa index.html.
+   Thư mục KIEM_TOAN và tài liệu TXT chỉ để lưu đối chiếu, không cần tải lên GitHub.
+4. Chọn commit trực tiếp vào main, ghi "Cap nhat TTATGT V2.0", Commit changes.
+5. Về Vercel > dự án cũ > Deployments. Chờ deployment mới Ready.
+6. Mở URL chính: https://sotayconganphuonggiaothong-ecru.vercel.app
+   Kiểm tra tiêu đề V2.0. Có thể Ctrl+F5 trên máy tính, trên iPhone/iPad
+   mở ứng dụng khi có mạng, đóng rồi mở lại; kiểm tra phiên bản trước khi sử dụng offline.
+7. Tra cứu nồng độ cồn, chọn ô tô/xe máy. Thử các mức trừ 04, 10 điểm
+   và các hành vi tước GPLX. Dùng nút Chạy kiểm tra hồi quy.
+8. Nếu không thành công, giữ bản cũ, có thể dùng Instant Rollback trên Vercel.
+
+V2.0 là công cụ tra cứu, không phải văn bản hợp nhất chính thức. Đọc toàn văn,
+kiểm tra thời điểm, điều kiện, chủ thể, thẩm quyền trước khi xử phạt. Không
+khẳng định công cụ bao quát mọi văn bản liên quan; cần kiểm duyệt pháp lý.
