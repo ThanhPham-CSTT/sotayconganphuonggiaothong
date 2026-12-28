@@ -4,3 +4,12 @@
 .v134-result-strip{display:flex;gap:7px;flex-wrap:wrap;margin:-2px 0 8px}.v134-result-strip span,.case-selected span{display:inline-block;border-radius:999px;padding:4px 8px;font-size:12px;font-weight:900}.effective-current{background:#ecfdf3;color:#027a48;border:1px solid #abefc6}.effective-future{background:#fff7ed;color:#b54708;border:1px solid #fedf89}.effective-expired{background:#f2f4f7;color:#475467;border:1px solid #d0d5dd}.authority-ok{background:#ecfdf3;color:#027a48;border:1px solid #abefc6}.authority-transfer{background:#fef3f2;color:#b42318;border:1px solid #fecdca}.authority-reference{background:#f4f3ff;color:#5925dc;border:1px solid #d9d6fe}.authority-review{background:#fffaeb;color:#b54708;border:1px solid #fedf89}.v134-authority-box{border-left:4px solid #027a48;background:#f0fdf4}.v134-effective-box{border-left:4px solid #7c3aed;background:#faf5ff}.case-add{margin-top:10px;background:#1d4ed8;color:#fff;border-color:#1d4ed8}.case-add:disabled{background:#e4e7ec;color:#667085;border-color:#d0d5dd;cursor:not-allowed}
 @media(min-width:760px){.field-case-grid{grid-template-columns:repeat(3,1fr)}.evidence-grid{grid-template-columns:repeat(4,1fr)}.field-case-toggle{right:24px}}
 @media print{body.print-case>*{display:none!important}body.print-case main{display:block!important;padding:0}body.print-case main>*{display:none!important}body.print-case #fieldCasePanel{display:block!important;border:0;box-shadow:none}body.print-case #fieldCasePanel>*{display:none!important}body.print-case #fieldCasePanel .section-title,body.print-case #fieldCasePanel #caseOutput{display:block!important}body.print-case #caseOutput{background:#fff;color:#000;max-height:none;border:0;font-size:11pt}}
+
+/* GPLX V1.1.2 */
+.gplx-box{display:block;padding:8px 10px;border-radius:8px;border:1px solid #a0aec0;line-height:1.4;overflow-wrap:anywhere}
+.gplx-label{font-weight:800;font-size:15px}
+.gplx-ref{font-size:12px;margin-top:4px;line-height:1.4}
+.gplx-positive{background:#fff0ef;border-color:#d14a45;color:#9a201b}
+.gplx-revoke{background:#fff4df;border-color:#d0972b;color:#794d04}
+.gplx-neutral{background:#e9f4ed;border-color:#87b29a;color:#214d33}
+.gplx-unknown{background:#f3f4f6;border-color:#9ca3af;color:#3d4652}

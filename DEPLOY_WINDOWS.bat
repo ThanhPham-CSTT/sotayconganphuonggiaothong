@@ -10,7 +10,7 @@ if errorlevel 1 (
 )
 
 echo ============================================================
-echo SO TAY CA PHUONG V14.3.1 - TRA CUU THEO LOAI XE
+echo SO TAY CA PHUONG V1.1.2 - TRA CUU THEO LOAI XE
 echo ============================================================
 echo Khi duoc hoi, chon Link to existing project va chon DUNG project cu.
 echo Khong chon tao project moi.
@@ -28,7 +28,7 @@ call npx --yes vercel@latest
 if errorlevel 1 goto :failed
 
 echo.
-echo Hay mo URL Preview vua hien thi va kiem tra /version.json phai la V14.3.1.
+echo Hay mo URL Preview vua hien thi va kiem tra /version.json phai la V1.1.2.
 choice /C YN /M "Preview da dung, cap nhat Production ngay"
 if errorlevel 2 goto :cancelled
 
@@ -36,7 +36,7 @@ call npx --yes vercel@latest --prod
 if errorlevel 1 goto :failed
 
 echo.
-echo [THANH CONG] Da gui V14.3.1 len Production cua project da lien ket.
+echo [THANH CONG] Da gui V1.1.2 len Production cua project da lien ket.
 echo Mo website khi co mang va tai lai 2 lan de service worker cap nhat.
 pause
 exit /b 0

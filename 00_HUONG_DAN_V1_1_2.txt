@@ -1,0 +1,10 @@
+SỔ TAY TTATGT V1.1.2 – BẢN SỬA TRỪ ĐIỂM GPLX
+Ngày 28/12/2026. Bản sửa dựa trên V1.1.1, không thay thế toàn bộ kiểm toán pháp lý.
+1. Giữ project Vercel cũ. Giải nén, chạy DEPLOY_WINDOWS.bat, chọn đúng project, kiểm tra Preview trước khi xác nhận Production.
+2. Kiểm tra version.json: TTATGT V1.1.2. Sau khi lên Production, mở ứng dụng khi có mạng và tải lại hai lần để cache mới được kích hoạt.
+3. Tìm nồng độ cồn, cồn, sử dụng cồn, xe máy nồng độ cồn, ô tô nồng độ cồn. Mức 1: 04 điểm, mức 2: 10 điểm; mức 3 và từ chối kiểm tra: tước GPLX 22–24 tháng. Tìm Điều 6 khoản 10 / Điều 7 khoản 10 / Điều 13 khoản 8 điểm b.
+4. Đã kiểm tra lại trường trừ điểm, thêm căn cứ và năm dòng vi phạm thiếu; phân biệt tước, không quy định, chưa xác nhận, điều khoản tham chiếu, và trường hợp có điều kiện. Dữ liệu gộp vẫn phải đối chiếu đúng điểm cụ thể. Không phải bộ văn bản hợp nhất toàn diện, các nội dung mức tiền, thẩm quyền, thời hạn, hiệu lực khác chưa kiểm toán lại toàn bộ.
+5. NĐ 168/2024/NĐ-CP: https://vanban.chinhphu.vn/?docid=212167&pageid=27160
+NĐ 238/2026/NĐ-CP: https://vanban.chinhphu.vn/?docid=218613&pageid=27160
+Toàn văn NĐ168: https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm
+NĐ452/2026/NĐ-CP có hiệu lực 15/02/2027, không áp dụng trước ngày hiệu lực.
