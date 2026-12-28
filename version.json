@@ -1,5 +1,5 @@
 {
-  "release": "TTATGT V2.2",
+  "release": "TTATGT V2.3",
   "audit_date": "2026-12-28",
   "rows": 835,
   "confiscation": 36,
@@ -12,8 +12,8 @@
   "remedy": 146,
   "points": 208,
   "cap_listed": 181,
-  "offline_cache": "so-tay-ttatgt-v220-20261228",
-  "status": "legal structure and jurisdiction audit, no automatic adjudication",
+  "offline_cache": "so-tay-ttatgt-v230-20261228",
+  "status": "multi-offense reference worksheet, legal data preserved from V2.2",
   "cap_conditional": 178,
   "cap_verify": 3,
   "cap_outside": 654,
@@ -22,5 +22,7 @@
   "source_match": 834,
   "source_review": 1,
   "amount_review": 16,
-  "matrix_corrections": 0
+  "matrix_corrections": 0,
+  "case_module": true,
+  "case_rule": "Article 52 XLVPHC; Article 50 ND168 as amended"
 }
